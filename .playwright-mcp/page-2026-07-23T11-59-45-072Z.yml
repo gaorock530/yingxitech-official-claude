@@ -1,0 +1,121 @@
+- generic [active] [ref=f1e1]:
+  - banner [ref=f1e2]:
+    - navigation [ref=f1e3]:
+      - link "Yingxi Tech 影袭科技" [ref=f1e4] [cursor=pointer]:
+        - /url: /
+        - img "Yingxi Tech" [ref=f1e5]
+        - generic [ref=f1e6]: 影袭科技
+      - generic [ref=f1e7]:
+        - link "首页" [ref=f1e8] [cursor=pointer]:
+          - /url: /
+        - link "关于我们" [ref=f1e9] [cursor=pointer]:
+          - /url: /about
+        - link "产品中心" [ref=f1e11] [cursor=pointer]:
+          - /url: /products
+        - link "AI Agent" [ref=f1e12] [cursor=pointer]:
+          - /url: /agent
+        - link "新闻动态" [ref=f1e13] [cursor=pointer]:
+          - /url: /news
+        - link "联系我们" [ref=f1e14] [cursor=pointer]:
+          - /url: /contact
+        - button "EN" [ref=f1e16]
+  - main [ref=f1e17]:
+    - generic [ref=f1e18]:
+      - heading "关于影袭科技" [level=1] [ref=f1e22]
+      - generic [ref=f1e25]:
+        - generic [ref=f1e27]:
+          - heading "愿景" [level=3] [ref=f1e28]
+          - paragraph [ref=f1e29]: 成为企业智能化转型的首选技术伙伴
+        - generic [ref=f1e31]:
+          - heading "使命" [level=3] [ref=f1e32]
+          - paragraph [ref=f1e33]: 以AI Agent技术赋能千行百业，让每个企业都能拥有自己的智能体
+      - generic [ref=f1e36]:
+        - heading "品牌故事" [level=2] [ref=f1e37]
+        - paragraph [ref=f1e38]: 影袭科技成立于AI技术爆发的时代浪潮之中。我们相信未来的企业将由人类与AI智能体共同驱动。从Agent基础设施到垂直行业应用，我们构建了完整的技术栈，帮助企业无缝拥抱AI时代。
+      - generic [ref=f1e40]:
+        - generic [ref=f1e41]:
+          - heading "核心团队" [level=2] [ref=f1e42]
+          - paragraph [ref=f1e43]: 来自顶尖科技公司和研究机构的工程师、研究员和产品专家，汇聚AI、分布式系统、产品设计等领域的顶尖人才
+        - generic [ref=f1e44]:
+          - generic [ref=f1e46]:
+            - generic [ref=f1e47]: 张
+            - heading "张明远" [level=3] [ref=f1e49]
+            - paragraph [ref=f1e50]: 创始人 & CEO
+            - paragraph [ref=f1e51]: 前某头部AI公司技术副总裁，10年AI产品研发经验
+          - generic [ref=f1e53]:
+            - generic [ref=f1e54]: 李
+            - heading "李雪琳" [level=3] [ref=f1e56]
+            - paragraph [ref=f1e57]: CTO
+            - paragraph [ref=f1e58]: 分布式系统专家，曾任多家科技公司首席架构师
+          - generic [ref=f1e60]:
+            - generic [ref=f1e61]: 王
+            - heading "王昊天" [level=3] [ref=f1e63]
+            - paragraph [ref=f1e64]: CPO
+            - paragraph [ref=f1e65]: 产品设计专家，多次从0到1打造百万用户级产品
+          - generic [ref=f1e67]:
+            - generic [ref=f1e68]: 陈
+            - heading "陈思雨" [level=3] [ref=f1e70]
+            - paragraph [ref=f1e71]: AI研究院院长
+            - paragraph [ref=f1e72]: 机器学习博士，在ACL、NeurIPS等顶会发表论文20余篇
+  - contentinfo [ref=f1e73]:
+    - generic [ref=f1e74]:
+      - generic [ref=f1e75]:
+        - generic [ref=f1e76]:
+          - generic [ref=f1e77]:
+            - img "Yingxi Tech" [ref=f1e78]
+            - generic [ref=f1e79]: 影袭科技
+          - paragraph [ref=f1e80]: 影袭科技 — 以AI Agent技术为核心，为企业构建智能化的未来
+        - generic [ref=f1e81]:
+          - heading "产品中心" [level=4] [ref=f1e82]
+          - list [ref=f1e83]:
+            - listitem [ref=f1e84]:
+              - link "媒体影音资源交流平台" [ref=f1e85] [cursor=pointer]:
+                - /url: /products
+            - listitem [ref=f1e86]:
+              - link "PDF文档扫描APP" [ref=f1e87] [cursor=pointer]:
+                - /url: /products
+            - listitem [ref=f1e88]:
+              - link "物业智慧管理平台" [ref=f1e89] [cursor=pointer]:
+                - /url: /products
+            - listitem [ref=f1e90]:
+              - link "智能教学辅助平台" [ref=f1e91] [cursor=pointer]:
+                - /url: /products
+        - generic [ref=f1e92]:
+          - heading "AI Agent" [level=4] [ref=f1e93]
+          - list [ref=f1e94]:
+            - listitem [ref=f1e95]:
+              - link "Agent开发平台" [ref=f1e96] [cursor=pointer]:
+                - /url: /agent
+            - listitem [ref=f1e97]:
+              - link "垂直领域Agent" [ref=f1e98] [cursor=pointer]:
+                - /url: /agent
+            - listitem [ref=f1e99]:
+              - link "多Agent协作" [ref=f1e100] [cursor=pointer]:
+                - /url: /agent
+            - listitem [ref=f1e101]:
+              - link "Agent基础设施" [ref=f1e102] [cursor=pointer]:
+                - /url: /agent
+        - generic [ref=f1e103]:
+          - heading "联系我们" [level=4] [ref=f1e104]
+          - list [ref=f1e105]:
+            - listitem [ref=f1e106]:
+              - link "联系我们" [ref=f1e107] [cursor=pointer]:
+                - /url: /contact
+            - listitem [ref=f1e108]:
+              - link "加入我们" [ref=f1e109] [cursor=pointer]:
+                - /url: /contact
+            - listitem [ref=f1e110]:
+              - link "新闻动态" [ref=f1e111] [cursor=pointer]:
+                - /url: /news
+            - listitem [ref=f1e112]:
+              - link "关于我们" [ref=f1e113] [cursor=pointer]:
+                - /url: /about
+      - generic [ref=f1e114]:
+        - paragraph [ref=f1e115]: © 2026 影袭网络技术有限公司 版权所有
+        - generic [ref=f1e116]:
+          - generic [ref=f1e117]: "ICP备案号: 待备案"
+          - link "隐私政策" [ref=f1e118] [cursor=pointer]:
+            - /url: /privacy
+          - link "服务条款" [ref=f1e119] [cursor=pointer]:
+            - /url: /terms
+  - button "Open Next.js Dev Tools" [ref=f1e125] [cursor=pointer]

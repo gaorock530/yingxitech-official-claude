@@ -1,0 +1,181 @@
+@import "tailwindcss";
+
+/* ============================================
+   影袭网络 (Yingxi Tech) — Brand Design Tokens
+   Primary: Red #E11A1A | Dark BG #050505
+   ============================================ */
+
+@theme inline {
+  /* ---- Brand ---- */
+  --color-brand-red: #E11A1A;
+  --color-brand-red-light: #FF2D2D;
+  --color-brand-red-dark: #B31515;
+  --color-brand-red-glow: rgba(225, 26, 26, 0.35);
+
+  /* ---- Surfaces ---- */
+  --color-surface-darkest: #050505;
+  --color-surface-dark: #0A0A0A;
+  --color-surface-mid: #111111;
+  --color-surface-light: #1A1A1A;
+  --color-surface-glass: rgba(255, 255, 255, 0.04);
+
+  /* ---- Text ---- */
+  --color-text-primary: #FFFFFF;
+  --color-text-secondary: #A0A0A0;
+  --color-text-muted: #666666;
+  --color-text-red: #E11A1A;
+
+  /* ---- Borders ---- */
+  --color-border-default: rgba(255, 255, 255, 0.08);
+  --color-border-hover: rgba(225, 26, 26, 0.3);
+  --color-border-glow: rgba(225, 26, 26, 0.5);
+
+  /* ---- Fonts ---- */
+  --font-sans: "Inter", "SF Pro Display", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: "JetBrains Mono", "SF Mono", "Fira Code", monospace;
+  --font-display: "Inter", "SF Pro Display", system-ui, sans-serif;
+
+  /* ---- Shadows ---- */
+  --shadow-red-glow: 0 0 40px rgba(225, 26, 26, 0.15);
+  --shadow-red-intense: 0 0 80px rgba(225, 26, 26, 0.25);
+  --shadow-card: 0 4px 30px rgba(0, 0, 0, 0.3);
+
+  /* ---- Animation ---- */
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-out-quint: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* ---- Base ---- */
+* {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+html[data-scroll-behavior="smooth"] {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--color-surface-darkest);
+  color: var(--color-text-primary);
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+}
+
+/* ---- Selection ---- */
+::selection {
+  background: rgba(225, 26, 26, 0.3);
+  color: #FFFFFF;
+}
+
+/* ---- Scrollbar ---- */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-surface-darkest);
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(225, 26, 26, 0.4);
+}
+
+/* ---- Glass utility ---- */
+.glass {
+  background: rgba(18, 18, 18, 0.8);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.glass:hover {
+  border-color: rgba(225, 26, 26, 0.2);
+}
+
+/* Respect reduced motion preferences */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* ---- Neon text ---- */
+.neon-text {
+  text-shadow: 0 0 20px rgba(225, 26, 26, 0.5), 0 0 40px rgba(225, 26, 26, 0.2);
+}
+
+/* ---- Scroll-reveal & entrance animations (GPU-accelerated, zero forced reflow) ---- */
+@keyframes hero-content-in {
+  from { opacity: 0; transform: translateY(30px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+@keyframes hero-badge-in {
+  from { opacity: 0; transform: scale(0.9); }
+  to   { opacity: 1; transform: scale(1); }
+}
+@keyframes scroll-indicator-bounce {
+  0%, 100% { transform: translateY(0); }
+  50%      { transform: translateY(8px); }
+}
+@keyframes navbar-in {
+  from { transform: translateY(-100%); }
+  to   { transform: translateY(0); }
+}
+@keyframes mobile-menu-in {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+@keyframes mobile-menu-out {
+  from { opacity: 1; }
+  to   { opacity: 0; }
+}
+@keyframes mobile-nav-item-in {
+  from { opacity: 0; transform: translateY(20px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+.animate-hero-content     { animation: hero-content-in 1s var(--ease-out-expo) both; }
+.animate-hero-badge       { animation: hero-badge-in 0.6s var(--ease-out-expo) 0.3s both; }
+.animate-scroll-indicator { animation: scroll-indicator-bounce 1s ease-in-out infinite; }
+.animate-navbar-in        { animation: navbar-in 0.6s var(--ease-out-expo) both; }
+.animate-mobile-menu-in   { animation: mobile-menu-in 0.2s ease-out both; }
+.animate-mobile-menu-out  { animation: mobile-menu-out 0.15s ease-out both; }
+
+/* ---- Orbit animations (CSS-only, zero JS) ---- */
+@keyframes orbit-rotate-1 { to { transform: rotate(360deg); } }
+@keyframes orbit-rotate-2 { to { transform: rotate(360deg); } }
+@keyframes orbit-rotate-3 { to { transform: rotate(360deg); } }
+@keyframes orbit-pulse {
+  0%, 100% { transform: scale(1); opacity: 0.5; }
+  50%      { transform: scale(1.5); opacity: 1; }
+}
+@keyframes orbit-dot-1 { to { transform: rotate(360deg); } }
+@keyframes orbit-dot-2 { to { transform: rotate(360deg); } }
+@keyframes orbit-dot-3 { to { transform: rotate(360deg); } }
+@keyframes orbit-dot-4 { to { transform: rotate(360deg); } }
+
+.animate-orbit-ring-1 { animation: orbit-rotate-1 20s linear infinite; }
+.animate-orbit-ring-2 { animation: orbit-rotate-2 30s linear infinite; }
+.animate-orbit-ring-3 { animation: orbit-rotate-3 40s linear infinite; }
+.animate-orbit-pulse  { animation: orbit-pulse 1s ease-in-out infinite; }
+.animate-orbit-dot-1 { animation: orbit-dot-1 4s linear infinite; transform-origin: 0 60px; }
+.animate-orbit-dot-2 { animation: orbit-dot-2 5s linear infinite; transform-origin: 0 90px; }
+.animate-orbit-dot-3 { animation: orbit-dot-3 6s linear infinite; transform-origin: 0 120px; }
+.animate-orbit-dot-4 { animation: orbit-dot-4 7s linear infinite; transform-origin: 0 150px; }
+
+/* ---- Gradient text ---- */
+.gradient-text {
+  background: linear-gradient(135deg, #E11A1A 0%, #FF4444 50%, #E11A1A 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}

@@ -1,0 +1,26 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "matcher": "",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "bash /Users/magic/obsidian/magic-memory/.scripts/smart-retrieve.sh /Users/magic/Documents/code/ai/yingxitech-official-site"
+          }
+        ]
+      }
+    ],
+    "SessionEnd": [
+      {
+        "matcher": "",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "bash /Users/magic/obsidian/magic-memory/.scripts/session-capture.sh"
+          }
+        ]
+      }
+    ]
+  }
+}

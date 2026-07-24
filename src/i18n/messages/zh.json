@@ -1,0 +1,135 @@
+{
+  "nav": {
+    "home": "首页",
+    "about": "关于我们",
+    "products": "产品中心",
+    "agent": "AI Agent",
+    "news": "新闻动态",
+    "contact": "联系我们"
+  },
+  "hero": {
+    "title": "智能体驱动",
+    "titleHighlight": "企业进化",
+    "subtitle": "影袭网络 — 以AI Agent技术为核心，为企业构建智能化的未来",
+    "badge": "企业智能",
+    "cta": "探索我们的产品",
+    "ctaSecondary": "了解更多"
+  },
+  "capabilities": {
+    "title": "核心能力",
+    "subtitle": "全栈AI Agent技术体系，从基础设施到行业应用",
+    "agentPlatform": {
+      "title": "Agent开发平台",
+      "desc": "可视化构建、编排与部署AI智能体，零代码即可打造企业级Agent应用"
+    },
+    "verticalAgent": {
+      "title": "垂直领域Agent",
+      "desc": "针对金融、物业、教育等行业深度优化的预构建智能体解决方案"
+    },
+    "multiAgent": {
+      "title": "多Agent协作",
+      "desc": "多智能体协同工作流引擎，复杂任务自动分解与并行执行"
+    },
+    "infrastructure": {
+      "title": "Agent基础设施",
+      "desc": "工具调用、记忆管理、安全护栏 — 企业级Agent运行的坚实底座"
+    }
+  },
+  "products": {
+    "title": "产品矩阵",
+    "subtitle": "五大产品线，覆盖影音、文档、物业、教育、Web3",
+    "media": {
+      "title": "媒体影音资源交流平台",
+      "desc": "智能化的媒体资源管理与分发平台，支持海量影音内容的高效流转"
+    },
+    "pdf": {
+      "title": "PDF文档扫描APP",
+      "desc": "AI驱动的智能文档扫描与识别工具，让纸质文档数字化从未如此简单"
+    },
+    "property": {
+      "title": "物业智慧管理平台",
+      "desc": "基于AI Agent的智能物业管理解决方案，提升运营效率与服务质量"
+    },
+    "education": {
+      "title": "智能教学辅助平台",
+      "desc": "AI赋能个性化教育的下一代教学工具，让每个学生都有专属AI导师"
+    },
+    "web3": {
+      "title": "Web3分布式资源平台",
+      "desc": "去中心化的分布式资源管理与共享网络，构建新型数字资源生态"
+    },
+    "comingSoon": "即将推出"
+  },
+  "tech": {
+    "title": "技术亮点",
+    "subtitle": "前沿技术栈驱动，打造高性能、可扩展的AI应用",
+    "items": [
+      { "label": "大语言模型集成", "value": "深度集成主流LLM，支持多模型路由与编排" },
+      { "label": "RAG知识检索增强", "value": "企业级检索增强生成，让AI真正理解您的业务" },
+      { "label": "多模态理解", "value": "文本、图像、语音、视频全模态AI能力" },
+      { "label": "分布式架构", "value": "云原生分布式架构，弹性伸缩、高可用" }
+    ]
+  },
+  "about": {
+    "title": "关于影袭网络",
+    "vision": "愿景",
+    "visionText": "成为企业智能化转型的首选技术伙伴",
+    "mission": "使命",
+    "missionText": "以AI Agent技术赋能千行百业，让每个企业都能拥有自己的智能体",
+    "story": "品牌故事",
+    "storyText": "影袭网络成立于AI技术爆发的时代浪潮之中。我们相信未来的企业将由人类与AI智能体共同驱动。从Agent基础设施到垂直行业应用，我们构建了完整的技术栈，帮助企业无缝拥抱AI时代。",
+    "team": "核心团队",
+    "teamText": "来自顶尖科技公司和研究机构的工程师、研究员和产品专家，汇聚AI、分布式系统、产品设计等领域的顶尖人才",
+    "members": [
+      { "name": "张明远", "role": "创始人 & CEO", "bio": "前某头部AI公司技术副总裁，10年AI产品研发经验" },
+      { "name": "李雪琳", "role": "CTO", "bio": "分布式系统专家，曾任多家科技公司首席架构师" },
+      { "name": "王昊天", "role": "CPO", "bio": "产品设计专家，多次从0到1打造百万用户级产品" },
+      { "name": "陈思雨", "role": "AI研究院院长", "bio": "机器学习博士，在ACL、NeurIPS等顶会发表论文20余篇" }
+    ]
+  },
+  "contact": {
+    "title": "联系我们",
+    "subtitle": "期待与您探讨AI赋能企业的无限可能",
+    "form": {
+      "name": "姓名",
+      "email": "邮箱",
+      "company": "公司",
+      "message": "留言内容",
+      "submit": "发送消息",
+      "success": "感谢您的留言，我们会尽快回复！",
+      "placeholder": {
+        "name": "请输入您的姓名",
+        "email": "请输入您的邮箱",
+        "company": "请输入您的公司名称",
+        "message": "请描述您的需求或合作意向..."
+      }
+    },
+    "info": {
+      "addressText": "中国 · 河南省郑州市",
+"address": "办公地址",
+      "email": "电子邮箱",
+      "phone": "联系电话"
+    },
+    "careers": "加入我们",
+    "careersText": "我们正在寻找对AI技术充满热情的伙伴"
+  },
+  "news": {
+    "title": "新闻动态",
+    "subtitle": "了解影袭网络的最新进展与技术洞察",
+    "readMore": "阅读全文",
+    "back": "返回列表"
+  },
+  "common": {
+    "learnMore": "了解更多",
+    "contactUs": "联系我们",
+    "comingSoon": "即将推出",
+    "language": "EN",
+    "scrollDown": "向下滚动"
+  },
+  "footer": {
+    "copyright": "© 2026 影袭网络技术有限公司 版权所有",
+    "icp": "ICP备案号",
+    "privacy": "隐私政策",
+    "terms": "服务条款"
+  }
+}

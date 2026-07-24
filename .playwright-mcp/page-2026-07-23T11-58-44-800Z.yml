@@ -1,0 +1,203 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - navigation [ref=e3]:
+      - link "Yingxi Tech 影袭科技" [ref=e4] [cursor=pointer]:
+        - /url: /
+        - img "Yingxi Tech" [ref=e5]
+        - generic [ref=e6]: 影袭科技
+      - generic [ref=e7]:
+        - link "首页" [ref=e8] [cursor=pointer]:
+          - /url: /
+        - link "关于我们" [ref=e10] [cursor=pointer]:
+          - /url: /about
+        - link "产品中心" [ref=e11] [cursor=pointer]:
+          - /url: /products
+        - link "AI Agent" [ref=e12] [cursor=pointer]:
+          - /url: /agent
+        - link "新闻动态" [ref=e13] [cursor=pointer]:
+          - /url: /news
+        - link "联系我们" [ref=e14] [cursor=pointer]:
+          - /url: /contact
+        - button "EN" [ref=e16]
+  - main [ref=e17]:
+    - generic [ref=e18]:
+      - generic [ref=e23]:
+        - paragraph [ref=e24]: AI Agent · Enterprise Intelligence
+        - heading "智能体驱动 企业进化" [level=1] [ref=e25]: 智能体驱动企业进化
+        - paragraph [ref=e26]: 影袭科技 — 以AI Agent技术为核心，为企业构建智能化的未来
+        - generic [ref=e27]:
+          - link "探索我们的产品" [ref=e28] [cursor=pointer]:
+            - /url: /products
+          - link "了解更多" [ref=e29] [cursor=pointer]:
+            - /url: /about
+      - generic [ref=e30]: 向下滚动
+    - generic [ref=e36]:
+      - generic [ref=e38]:
+        - heading "核心能力" [level=2] [ref=e39]
+        - paragraph [ref=e40]: 全栈AI Agent技术体系，从基础设施到行业应用
+      - generic [ref=e41]:
+        - generic [ref=e43]:
+          - heading "Agent开发平台" [level=3] [ref=e47]
+          - paragraph [ref=e48]: 可视化构建、编排与部署AI智能体，零代码即可打造企业级Agent应用
+        - generic [ref=e50]:
+          - heading "垂直领域Agent" [level=3] [ref=e54]
+          - paragraph [ref=e55]: 针对金融、物业、教育等行业深度优化的预构建智能体解决方案
+        - generic [ref=e57]:
+          - heading "多Agent协作" [level=3] [ref=e61]
+          - paragraph [ref=e62]: 多智能体协同工作流引擎，复杂任务自动分解与并行执行
+        - generic [ref=e64]:
+          - heading "Agent基础设施" [level=3] [ref=e68]
+          - paragraph [ref=e69]: 工具调用、记忆管理、安全护栏 — 企业级Agent运行的坚实底座
+    - generic [ref=e71]:
+      - generic [ref=e73]:
+        - heading "产品矩阵" [level=2] [ref=e74]
+        - paragraph [ref=e75]: 五大产品线，覆盖影音、文档、物业、教育、Web3
+      - generic [ref=e76]:
+        - generic [ref=e78]:
+          - generic [ref=e80]: "01"
+          - generic [ref=e81]:
+            - heading "媒体影音资源交流平台" [level=3] [ref=e82]
+            - paragraph [ref=e83]: 智能化的媒体资源管理与分发平台，支持海量影音内容的高效流转
+        - generic [ref=e85]:
+          - generic [ref=e87]: "02"
+          - generic [ref=e88]:
+            - heading "PDF文档扫描APP" [level=3] [ref=e89]
+            - paragraph [ref=e90]: AI驱动的智能文档扫描与识别工具，让纸质文档数字化从未如此简单
+        - generic [ref=e92]:
+          - generic [ref=e94]: "03"
+          - generic [ref=e95]:
+            - heading "物业智慧管理平台" [level=3] [ref=e96]
+            - paragraph [ref=e97]: 基于AI Agent的智能物业管理解决方案，提升运营效率与服务质量
+        - generic [ref=e99]:
+          - generic [ref=e101]: "04"
+          - generic [ref=e102]:
+            - heading "智能教学辅助平台" [level=3] [ref=e103]
+            - paragraph [ref=e104]: AI赋能个性化教育的下一代教学工具，让每个学生都有专属AI导师
+          - generic [ref=e105]: 即将推出
+        - generic [ref=e107]:
+          - generic [ref=e109]: "05"
+          - generic [ref=e110]:
+            - heading "Web3分布式资源平台" [level=3] [ref=e111]
+            - paragraph [ref=e112]: 去中心化的分布式资源管理与共享网络，构建新型数字资源生态
+          - generic [ref=e113]: 即将推出
+      - link "了解更多" [ref=e116] [cursor=pointer]:
+        - /url: /products
+    - generic [ref=e121]:
+      - generic [ref=e123]:
+        - heading "技术亮点" [level=2] [ref=e124]
+        - paragraph [ref=e125]: 前沿技术栈驱动，打造高性能、可扩展的AI应用
+      - generic [ref=e127]:
+        - generic [ref=e129]:
+          - generic [ref=e130]: "01"
+          - generic [ref=e132]:
+            - heading "大语言模型集成" [level=4] [ref=e133]
+            - paragraph [ref=e134]: 深度集成主流LLM，支持多模型路由与编排
+        - generic [ref=e136]:
+          - generic [ref=e137]: "02"
+          - generic [ref=e139]:
+            - heading "RAG知识检索增强" [level=4] [ref=e140]
+            - paragraph [ref=e141]: 企业级检索增强生成，让AI真正理解您的业务
+        - generic [ref=e143]:
+          - generic [ref=e144]: "03"
+          - generic [ref=e146]:
+            - heading "多模态理解" [level=4] [ref=e147]
+            - paragraph [ref=e148]: 文本、图像、语音、视频全模态AI能力
+        - generic [ref=e150]:
+          - generic [ref=e151]: "04"
+          - generic [ref=e153]:
+            - heading "分布式架构" [level=4] [ref=e154]
+            - paragraph [ref=e155]: 云原生分布式架构，弹性伸缩、高可用
+    - generic [ref=e169]:
+      - generic [ref=e171]:
+        - heading "新闻动态" [level=2] [ref=e172]
+        - paragraph [ref=e173]: 了解影袭科技的最新进展与技术洞察
+      - generic [ref=e174]:
+        - link "产品发布 2026-06-15 影袭科技发布Agent开发平台2.0 阅读全文" [ref=e176] [cursor=pointer]:
+          - /url: /news
+          - generic [ref=e177]:
+            - generic [ref=e178]: 产品发布
+            - generic [ref=e179]: 2026-06-15
+          - heading "影袭科技发布Agent开发平台2.0" [level=3] [ref=e180]
+          - generic [ref=e181]: 阅读全文
+        - link "技术突破 2026-05-20 多Agent协作系统通过企业级压力测试 阅读全文" [ref=e185] [cursor=pointer]:
+          - /url: /news
+          - generic [ref=e186]:
+            - generic [ref=e187]: 技术突破
+            - generic [ref=e188]: 2026-05-20
+          - heading "多Agent协作系统通过企业级压力测试" [level=3] [ref=e189]
+          - generic [ref=e190]: 阅读全文
+        - link "合作动态 2026-04-08 影袭科技与某头部物业集团达成战略合作 阅读全文" [ref=e194] [cursor=pointer]:
+          - /url: /news
+          - generic [ref=e195]:
+            - generic [ref=e196]: 合作动态
+            - generic [ref=e197]: 2026-04-08
+          - heading "影袭科技与某头部物业集团达成战略合作" [level=3] [ref=e198]
+          - generic [ref=e199]: 阅读全文
+    - generic [ref=e206]:
+      - heading "联系我们" [level=2] [ref=e207]
+      - paragraph [ref=e208]: 期待与您探讨AI赋能企业的无限可能
+      - link "联系我们" [ref=e209] [cursor=pointer]:
+        - /url: /contact
+  - contentinfo [ref=e210]:
+    - generic [ref=e211]:
+      - generic [ref=e212]:
+        - generic [ref=e213]:
+          - generic [ref=e214]:
+            - img "Yingxi Tech" [ref=e215]
+            - generic [ref=e216]: 影袭科技
+          - paragraph [ref=e217]: 影袭科技 — 以AI Agent技术为核心，为企业构建智能化的未来
+        - generic [ref=e218]:
+          - heading "产品中心" [level=4] [ref=e219]
+          - list [ref=e220]:
+            - listitem [ref=e221]:
+              - link "媒体影音资源交流平台" [ref=e222] [cursor=pointer]:
+                - /url: /products
+            - listitem [ref=e223]:
+              - link "PDF文档扫描APP" [ref=e224] [cursor=pointer]:
+                - /url: /products
+            - listitem [ref=e225]:
+              - link "物业智慧管理平台" [ref=e226] [cursor=pointer]:
+                - /url: /products
+            - listitem [ref=e227]:
+              - link "智能教学辅助平台" [ref=e228] [cursor=pointer]:
+                - /url: /products
+        - generic [ref=e229]:
+          - heading "AI Agent" [level=4] [ref=e230]
+          - list [ref=e231]:
+            - listitem [ref=e232]:
+              - link "Agent开发平台" [ref=e233] [cursor=pointer]:
+                - /url: /agent
+            - listitem [ref=e234]:
+              - link "垂直领域Agent" [ref=e235] [cursor=pointer]:
+                - /url: /agent
+            - listitem [ref=e236]:
+              - link "多Agent协作" [ref=e237] [cursor=pointer]:
+                - /url: /agent
+            - listitem [ref=e238]:
+              - link "Agent基础设施" [ref=e239] [cursor=pointer]:
+                - /url: /agent
+        - generic [ref=e240]:
+          - heading "联系我们" [level=4] [ref=e241]
+          - list [ref=e242]:
+            - listitem [ref=e243]:
+              - link "联系我们" [ref=e244] [cursor=pointer]:
+                - /url: /contact
+            - listitem [ref=e245]:
+              - link "加入我们" [ref=e246] [cursor=pointer]:
+                - /url: /contact
+            - listitem [ref=e247]:
+              - link "新闻动态" [ref=e248] [cursor=pointer]:
+                - /url: /news
+            - listitem [ref=e249]:
+              - link "关于我们" [ref=e250] [cursor=pointer]:
+                - /url: /about
+      - generic [ref=e251]:
+        - paragraph [ref=e252]: © 2026 影袭网络技术有限公司 版权所有
+        - generic [ref=e253]:
+          - generic [ref=e254]: "ICP备案号: 待备案"
+          - link "隐私政策" [ref=e255] [cursor=pointer]:
+            - /url: /privacy
+          - link "服务条款" [ref=e256] [cursor=pointer]:
+            - /url: /terms
+  - button "Open Next.js Dev Tools" [ref=e262] [cursor=pointer]
+  - alert [ref=e266]

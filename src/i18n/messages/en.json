@@ -1,0 +1,135 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "products": "Products",
+    "agent": "AI Agent",
+    "news": "News",
+    "contact": "Contact"
+  },
+  "hero": {
+    "title": "Agent-Powered",
+    "titleHighlight": "Enterprise Evolution",
+    "subtitle": "Yingxi Tech — Building the intelligent future for enterprises with AI Agent technology",
+    "badge": "Enterprise Intelligence",
+    "cta": "Explore Products",
+    "ctaSecondary": "Learn More"
+  },
+  "capabilities": {
+    "title": "Core Capabilities",
+    "subtitle": "Full-stack AI Agent technology, from infrastructure to industry applications",
+    "agentPlatform": {
+      "title": "Agent Development Platform",
+      "desc": "Visually build, orchestrate and deploy AI agents — no-code enterprise-grade Agent applications"
+    },
+    "verticalAgent": {
+      "title": "Vertical Domain Agents",
+      "desc": "Pre-built intelligent agent solutions optimized for finance, property management, education and more"
+    },
+    "multiAgent": {
+      "title": "Multi-Agent Collaboration",
+      "desc": "Multi-agent collaborative workflow engine for automatic decomposition and parallel execution of complex tasks"
+    },
+    "infrastructure": {
+      "title": "Agent Infrastructure",
+      "desc": "Tool calling, memory management, safety guardrails — the solid foundation for enterprise Agent operations"
+    }
+  },
+  "products": {
+    "title": "Product Matrix",
+    "subtitle": "Five product lines spanning media, documents, property, education, and Web3",
+    "media": {
+      "title": "Media Resource Exchange Platform",
+      "desc": "Intelligent media resource management and distribution platform for efficient content workflows"
+    },
+    "pdf": {
+      "title": "PDF Document Scanner",
+      "desc": "AI-powered intelligent document scanning and recognition — digitize paper documents effortlessly"
+    },
+    "property": {
+      "title": "Smart Property Management",
+      "desc": "AI Agent-based intelligent property management solution, elevating operational efficiency and service quality"
+    },
+    "education": {
+      "title": "Smart Teaching Assistant",
+      "desc": "Next-generation AI-empowered personalized education — every student with a dedicated AI tutor"
+    },
+    "web3": {
+      "title": "Web3 Distributed Resource Platform",
+      "desc": "Decentralized distributed resource management and sharing network for a new digital resource ecosystem"
+    },
+    "comingSoon": "Coming Soon"
+  },
+  "tech": {
+    "title": "Technology Highlights",
+    "subtitle": "Cutting-edge tech stack powering high-performance, scalable AI applications",
+    "items": [
+      { "label": "LLM Integration", "value": "Deep integration with major LLMs, supporting multi-model routing and orchestration" },
+      { "label": "RAG Knowledge Retrieval", "value": "Enterprise-grade Retrieval-Augmented Generation — let AI truly understand your business" },
+      { "label": "Multi-Modal Understanding", "value": "Full-modal AI capabilities across text, image, voice, and video" },
+      { "label": "Distributed Architecture", "value": "Cloud-native distributed architecture with elastic scaling and high availability" }
+    ]
+  },
+  "about": {
+    "title": "About Yingxi Tech",
+    "vision": "Vision",
+    "visionText": "To become the preferred technology partner for enterprise intelligent transformation",
+    "mission": "Mission",
+    "missionText": "Empower every industry with AI Agent technology, enabling every enterprise to have its own intelligent agents",
+    "story": "Our Story",
+    "storyText": "Yingxi Tech was founded amid the explosion of AI technology. We believe the enterprises of tomorrow will be co-driven by humans and AI agents. From Agent infrastructure to vertical industry applications, we've built a complete technology stack to help enterprises seamlessly embrace the AI era.",
+    "team": "Core Team",
+    "teamText": "Engineers, researchers, and product experts from top tech companies and research institutions, bringing together top talent in AI, distributed systems, and product design",
+    "members": [
+      { "name": "Mingyuan Zhang", "role": "Founder & CEO", "bio": "Former VP of Technology at a leading AI company, 10 years of AI product R&D experience" },
+      { "name": "Xuelin Li", "role": "CTO", "bio": "Distributed systems expert, former Chief Architect at multiple tech companies" },
+      { "name": "Haotian Wang", "role": "CPO", "bio": "Product design expert, built multiple million-user products from the ground up" },
+      { "name": "Siyu Chen", "role": "Head of AI Research", "bio": "PhD in Machine Learning, published 20+ papers at ACL, NeurIPS, and other top conferences" }
+    ]
+  },
+  "contact": {
+    "title": "Contact Us",
+    "subtitle": "Looking forward to exploring the infinite possibilities of AI for enterprises",
+    "form": {
+      "name": "Name",
+      "email": "Email",
+      "company": "Company",
+      "message": "Message",
+      "submit": "Send Message",
+      "success": "Thank you for your message! We'll get back to you soon.",
+      "placeholder": {
+        "name": "Enter your name",
+        "email": "Enter your email",
+        "company": "Enter your company name",
+        "message": "Describe your needs or collaboration ideas..."
+      }
+    },
+    "info": {
+      "addressText": "Zhengzhou, Henan, China",
+"address": "Address",
+      "email": "Email",
+      "phone": "Phone"
+    },
+    "careers": "Join Us",
+    "careersText": "We're looking for people passionate about AI technology"
+  },
+  "news": {
+    "title": "News & Insights",
+    "subtitle": "Latest updates and technical insights from Yingxi Tech",
+    "readMore": "Read More",
+    "back": "Back to List"
+  },
+  "common": {
+    "learnMore": "Learn More",
+    "contactUs": "Contact Us",
+    "comingSoon": "Coming Soon",
+    "language": "中文",
+    "scrollDown": "Scroll Down"
+  },
+  "footer": {
+    "copyright": "© 2026 Yingxi Network Technology Co., Ltd. All Rights Reserved.",
+    "icp": "ICP License",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Service"
+  }
+}
